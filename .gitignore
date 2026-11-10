@@ -1,0 +1,34 @@
+# Visual Studio / MSVC build output
+build/
+out/
+bin/
+obj/
+.vs/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.idb
+*.suo
+*.vcxproj.user
+
+# CMake generated files (in-source runs only; normal builds live in build/)
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CMakeConfigureLog.yaml
+ZERO_CHECK.vcxproj*
+ALL_BUILD.vcxproj*
+
+# Release packages
+*.zip
+*.exe
+
+# Regression test run output
+test/*-result.txt
+
+# Editors / OS
+.vscode/
+.DS_Store
+Thumbs.db
