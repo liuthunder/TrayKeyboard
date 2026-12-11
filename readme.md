@@ -9,6 +9,10 @@ TrayKeyboard 是一个 Windows 托盘按键工具。程序启动后会在系统�
 - 复制（Ctrl+C）
 - 粘贴（Ctrl+V）
 
+## 演示
+
+![使用演示](media/demo.gif)
+
 ## 适用场景
 
 - 触屏设备上补充常用编辑按键
